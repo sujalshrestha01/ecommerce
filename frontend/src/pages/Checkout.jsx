@@ -20,7 +20,7 @@ const Checkout = () => {
   }, [total]);
 
   return (
-    <div className="p-6 max-w-md mx-auto">
+    <div className="p-6 max-w-md mx-auto mt-30">
       <h1 className="text-2xl font-bold mb-4">Checkout</h1>
       <p>Total Amount: Rs. {total}</p>
 

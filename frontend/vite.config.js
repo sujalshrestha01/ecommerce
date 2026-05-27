@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react(),tailwindcss()],
   server: {
     allowedHosts: [
-      'interteam-runtishly-elane.ngrok-free.dev', // your Ngrok URL host
+      '.ngrok-free.dev', // This allows ANY ngrok subdomain
       'localhost',
     ],
   },
