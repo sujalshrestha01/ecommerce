@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const instance = axios.create({
-  baseURL: "http://localhost:5000/api"
+  // This checks for a production URL environment variable first, then falls back to localhost
+  baseURL: import.meta.env.VITE_API_URL + "/api" || "http://localhost:5000/api"
 });
 
 instance.interceptors.request.use((config) => {
