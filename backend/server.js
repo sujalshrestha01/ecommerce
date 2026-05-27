@@ -13,7 +13,7 @@ const app = express();
 app.use(cors({
   origin: [
     "http://localhost:5173",             
-    "https://ecommerce-nine-tau-68.vercel.app/"   
+    "https://ecommerce-nine-tau-68.vercel.app"   
   ],
   credentials: true
 }));
